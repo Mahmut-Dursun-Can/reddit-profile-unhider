@@ -50,7 +50,13 @@ export default function Row({ item, iconMap }) {
           )}
           <span className="rpu-sub">r/{data.subreddit}</span>
         </div>
-        <span className="rpu-date">{date}</span>
+
+        <div className="rpu-meta">
+          <span className="rpu-score">
+            ▲ {data.score ?? 0}
+          </span>
+          <span className="rpu-date">{date}</span>
+        </div>
       </div>
 
       {!isComment && data.title && (
