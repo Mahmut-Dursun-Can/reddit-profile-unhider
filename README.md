@@ -21,7 +21,7 @@ This extension does not collect, store, or transmit any personal user data to ex
 
 All requests are made directly from the client (browser) to the Arctic Shift API. The extension only constructs request URLs and forwards them without intercepting or persisting any data.
 
-No backend server is used, and no data is stored locally or remotely by this extension.
+No backend server is used.
 
 The extension does not use cookies, tracking scripts, or analytics
 
